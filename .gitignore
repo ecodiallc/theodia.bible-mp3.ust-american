@@ -1,0 +1,3 @@
+# In-flight download partials — never commit a half-written archive.
+*.part
+.DS_Store
